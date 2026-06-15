@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "168735190593",
+    "project_id": "notiva-bec64",
+    "storage_bucket": "notiva-bec64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168735190593:android:d1ec4f31bb6cdcd28020c0",
+        "android_client_info": {
+          "package_name": "com.example.notiva"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZ7WLWLLyONFUeLbcjfb1mnK5pgnLxLM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
